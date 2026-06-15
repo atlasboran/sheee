@@ -128,7 +128,7 @@ export default function FAQSection() {
           }}>
             <p style={{ fontSize: "13px", fontWeight: "600", color: isDark ? "#f5f5f7" : "#1f2937", marginBottom: "4px" }}>Baska sorunuz mu var?</p>
             <p style={{ fontSize: "11px", color: isDark ? "#6b6b85" : "#6b7280", marginBottom: "10px" }}>WhatsApp uzerinden bize ulasabilirsiniz.</p>
-            <a href="https://wa.me/905445664269?text=Merhaba%2C%20bir%20sorum%20var."
+            <a href="https://wa.me/905416362571?text=Merhaba%2C%20bir%20sorum%20var."
               target="_blank" rel="noopener noreferrer"
               style={{
                 display: "inline-flex", alignItems: "center", gap: "6px",

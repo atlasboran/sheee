@@ -58,7 +58,7 @@ export default function OrderChannels() {
 
           {/* WhatsApp */}
           <motion.a
-            href="https://wa.me/905401432224?text=Merhaba%2C%20kap%C4%B1%20isimli%C4%9Fi%20sipari%C5%9F%20vermek%20istiyorum."
+            href="https://wa.me/905416362571?text=Merhaba%2C%20kap%C4%B1%20isimli%C4%9Fi%20sipari%C5%9F%20vermek%20istiyorum."
             target="_blank"
             rel="noopener noreferrer"
             initial={{ opacity: 0, y: 20 }}

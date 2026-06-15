@@ -194,7 +194,7 @@ export default function Header() {
               {/* Logo */}
               <Link href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", flexShrink: 0 }}>
                 <div className="sh-logo-wrap">
-                  <Image src={isDark ? "/logo-white.svg" : "/logo.svg"} alt="SheLife Logo" width={240} height={80}
+                  <Image src={isDark ? "/logo-white.png" : "/logo.png"} alt="SheLife Logo" width={240} height={80}
                     className="sh-logo-img"
                     style={{ objectFit: "contain", objectPosition: "left center" }}
                     priority

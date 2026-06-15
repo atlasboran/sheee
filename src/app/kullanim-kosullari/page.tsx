@@ -84,7 +84,7 @@ export default function KullanimKosullariPage() {
 
             <div style={{ ...sectionStyle, marginBottom: 0 }}>
               <h2 style={h2Style}>6. Iletisim</h2>
-              <p style={pStyle}>Kullanim kosullari ile ilgili sorulariniz icin:<br />E-posta: akyakapro@gmail.com<br />Telefon: 0544 566 42 69</p>
+              <p style={pStyle}>Kullanim kosullari ile ilgili sorulariniz icin:<br />E-posta: akyakapro@gmail.com<br />Telefon: 0541 636 25 71</p>
             </div>
           </div>
         </div>

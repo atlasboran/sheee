@@ -74,7 +74,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         }}>
           <div style={{ textAlign: "center", marginBottom: "32px" }}>
             <div style={{ margin: "0 auto 20px", display: "flex", justifyContent: "center" }}>
-              <Image src="/logo-white.svg" alt="SheLife" width={160} height={56} style={{ objectFit: "contain" }} />
+              <Image src="/logo-white.png" alt="SheLife" width={160} height={56} style={{ objectFit: "contain" }} />
             </div>
             <p style={{ fontSize: "13px", color: "#6b6b85", marginTop: "2px" }}>Yönetim paneline giriş yapın</p>
           </div>
@@ -154,7 +154,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           padding: "24px 20px", borderBottom: "1px solid rgba(212,175,55,0.08)",
           display: "flex", alignItems: "center", gap: "12px",
         }}>
-          <Image src="/logo-white.svg" alt="SheLife" width={120} height={40} style={{ objectFit: "contain" }} />
+          <Image src="/logo-white.png" alt="SheLife" width={120} height={40} style={{ objectFit: "contain" }} />
         </div>
 
         {/* Nav */}

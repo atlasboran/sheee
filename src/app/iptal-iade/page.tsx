@@ -95,7 +95,7 @@ export default function IptalIadePage() {
 
             <div style={{ ...sectionStyle, marginBottom: 0 }}>
               <h2 style={h2Style}>5. Iletisim</h2>
-              <p style={pStyle}>Iptal ve iade talepleriniz icin:<br />WhatsApp: 0544 566 42 69<br />E-posta: akyakapro@gmail.com</p>
+              <p style={pStyle}>Iptal ve iade talepleriniz icin:<br />WhatsApp: 0541 636 25 71<br />E-posta: akyakapro@gmail.com</p>
             </div>
           </div>
         </div>

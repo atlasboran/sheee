@@ -201,7 +201,7 @@ export default async function SEOPage({
                     Hemen Sipariş Ver
                   </Link>
                   <a
-                    href="https://wa.me/905445664269"
+                    href="https://wa.me/905416362571"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold py-4 px-6 rounded-2xl hover:bg-[#20bd5a] transition-all active:scale-95"

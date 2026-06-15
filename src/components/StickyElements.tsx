@@ -27,7 +27,7 @@ export default function StickyElements() {
       <AnimatePresence>
         {showWhatsApp && (
           <motion.a
-            href="https://wa.me/905445664269?text=Merhaba%2C%20kap%C4%B1%20isimli%C4%9Fi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+            href="https://wa.me/905416362571?text=Merhaba%2C%20kap%C4%B1%20isimli%C4%9Fi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
             target="_blank"
             rel="noopener noreferrer"
             initial={{ scale: 0, opacity: 0 }}
@@ -97,7 +97,7 @@ export default function StickyElements() {
                 </a>
 
                 <a
-                  href="https://wa.me/905445664269?text=Merhaba%2C%20sipari%C5%9F%20vermek%20istiyorum."
+                  href="https://wa.me/905416362571?text=Merhaba%2C%20sipari%C5%9F%20vermek%20istiyorum."
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{

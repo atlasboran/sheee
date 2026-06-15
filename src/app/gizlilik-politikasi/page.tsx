@@ -93,7 +93,7 @@ export default function GizlilikPolitikasiPage() {
 
             <div style={{ ...sectionStyle, marginBottom: 0 }}>
               <h2 style={h2Style}>6. Iletisim</h2>
-              <p style={pStyle}>Gizlilik politikamizla ilgili sorulariniz icin bizimle iletisime gecebilirsiniz:<br />E-posta: akyakapro@gmail.com<br />Telefon: 0544 566 42 69</p>
+              <p style={pStyle}>Gizlilik politikamizla ilgili sorulariniz icin bizimle iletisime gecebilirsiniz:<br />E-posta: akyakapro@gmail.com<br />Telefon: 0541 636 25 71</p>
             </div>
           </div>
         </div>

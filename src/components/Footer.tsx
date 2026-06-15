@@ -27,7 +27,7 @@ export default function Footer() {
           {/* Brand & Contact */}
           <div>
             <div style={{ marginBottom: "1.5rem" }}>
-              <Image src="/logo-white.svg" alt="SheLife Logo" width={160} height={56} style={{ objectFit: "contain" }} />
+              <Image src="/logo-white.png" alt="SheLife Logo" width={160} height={56} style={{ objectFit: "contain" }} />
             </div>
             <p style={{ fontSize: "13px", color: isDark ? "#6b6b85" : "#9ca3af", lineHeight: "1.7", marginBottom: "1.5rem" }}>
               Premium kalitede kisiye ozel ahsap kapi isimligi. Izmir, Seferihisar merkezli uretim ile Turkiye&apos;nin her yerine ucretsiz kargo.

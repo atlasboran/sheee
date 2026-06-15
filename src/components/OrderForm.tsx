@@ -23,7 +23,7 @@ export default function OrderForm() {
     e.preventDefault();
     // In production, this would send to an API
     const whatsappText = `Merhaba, sipariş vermek istiyorum!%0A%0A📛 Ad Soyad: ${formData.fullName}%0A📱 Telefon: ${formData.phone}%0A🏷️ İsimlikte Yazılacak: ${formData.doorName}%0A🔢 Kapı No: ${formData.doorNumber}%0A📍 Adres: ${formData.address}, ${formData.city}%0A💳 Ödeme: ${getPaymentLabel(formData.paymentMethod)}%0A📝 Not: ${formData.note || "Yok"}`;
-    window.open(`https://wa.me/905445664269?text=${whatsappText}`, "_blank");
+    window.open(`https://wa.me/905416362571?text=${whatsappText}`, "_blank");
     setSubmitted(true);
   };
 

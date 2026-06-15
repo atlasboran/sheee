@@ -313,8 +313,8 @@ export const products: Product[] = [
 export const siteInfo = {
   name: "SheLife",
   tagline: "Premium İsimlik",
-  phone: "+90 544 566 42 69",
-  whatsapp: "905445664269",
+  phone: "+90 541 636 25 71",
+  whatsapp: "905416362571",
   location: "İzmir, Seferihisar",
   email: "info@shelife.site",
 };
