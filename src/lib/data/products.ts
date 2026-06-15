@@ -317,6 +317,8 @@ export const siteInfo = {
   whatsapp: "905416362571",
   location: "İzmir, Seferihisar",
   email: "info@shelife.site",
+  instagram: "shelife.com.tr",
+  instagramUrl: "https://instagram.com/shelife.com.tr",
 };
 
 // Güven rozeti

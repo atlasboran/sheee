@@ -41,6 +41,12 @@ export default function Footer() {
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={isDark ? "#d4af37" : "#c9a84c"} strokeWidth="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 Izmir, Seferihisar
               </div>
+              <a href={siteInfo.instagramUrl} target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", gap: "10px", color: "#f3f4f6", textDecoration: "none", fontSize: "14px", fontWeight: "600" }}
+                onMouseOver={e => e.currentTarget.style.color = isDark ? '#d4af37' : '#c9a84c'}
+                onMouseOut={e => e.currentTarget.style.color = '#f3f4f6'}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={isDark ? "#d4af37" : "#c9a84c"} strokeWidth="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @{siteInfo.instagram}
+              </a>
             </div>
           </div>
 

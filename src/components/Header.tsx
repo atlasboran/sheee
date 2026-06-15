@@ -136,6 +136,10 @@ export default function Header() {
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke={isDark ? "#a0a0b8" : "#6b7280"} strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.8.3 1.56.52 2.29a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.73.22 1.5.4 2.29.52A2 2 0 0 1 22 16.92z" /></svg>
                   {siteInfo.phone}
                 </a>
+                <a href={siteInfo.instagramUrl} target="_blank" rel="noopener noreferrer" style={{ fontSize: "11px", color: isDark ? "#a0a0b8" : "#6b7280", textDecoration: "none", display: "flex", alignItems: "center", gap: "4px" }}>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke={isDark ? "#a0a0b8" : "#6b7280"} strokeWidth="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  @{siteInfo.instagram}
+                </a>
                 <span style={{ fontSize: "11px", color: isDark ? "#d4af37" : "#f27a1a", fontWeight: "600", display: "flex", alignItems: "center", gap: "4px" }}>
                   <svg width="12" height="12" viewBox="0 0 24 24" fill={isDark ? "#d4af37" : "#f27a1a"}><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
                   4.9/5 Puan
