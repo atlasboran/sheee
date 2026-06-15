@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    // google: "YOUR_GOOGLE_VERIFICATION_CODE",
+    google: "r5uRL5ce2rlyqdWJ2od_7PaznASnp5CnY0dep3iFPew",
   },
   alternates: {
     canonical: SITE_URL,
